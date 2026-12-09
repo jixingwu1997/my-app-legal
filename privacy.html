@@ -1,11 +1,100 @@
 <!DOCTYPE html>
-<html>
-<head><title>我的个人应用</title></head>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - [我的个人应用]</title>
+  <style>
+    body { max-width: 760px; margin: 40px auto; padding: 0 20px;
+           font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+           line-height: 1.75; color: #222; }
+    h1 { font-size: 1.7em; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+    h2 { font-size: 1.2em; margin-top: 1.8em; }
+    ul { padding-left: 1.4em; }
+    code { background: #f4f4f4; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+    .updated { color: #666; font-size: 0.9em; }
+  </style>
+</head>
 <body>
-    <h1>我的个人应用</h1>
-    <p><strong>这个应用是做什么的：</strong>这是一个个人工具，用于连接你的 Google 账户，以便同步联系人信息。</p>
-    <p><strong>数据用途：</strong>仅用于实现联系人同步功能，不会用于任何其他目的。</p>
-    <!-- 关键：一个显著、可点击的隐私政策链接 -->
-    <p><a href="https://jixingwu1997.github.io/my-app-legal/privacy.html">隐私政策 (Privacy Policy)</a></p>
+
+<h1>隐私政策</h1>
+<p class="updated">最后更新日期：[2026 年 12 月 9 日]　|　生效日期：[2026 年 12 月 9 日]</p>
+
+<p>本隐私政策说明 <strong>[我的个人应用]</strong>（以下简称“本应用”）在你使用本应用时收集哪些数据、如何使用这些数据，以及你对自己数据拥有的权利。</p>
+
+<h2>1. 应用简介</h2>
+<p>本应用是一个由个人开发者维护的非商业性工具，用于 [用一句话说明功能，例如：连接你的 Google 账户，将联系人信息同步到本地进行备份]。本应用仅面向 [单个用户 / 授权用户本人] 使用，不提供公开注册，不向第三方提供服务。</p>
+
+<h2>2. 我们收集的数据</h2>
+<p>本应用仅在获得你通过 Google OAuth 明确授权的前提下，收集以下数据：</p>
+<ul>
+  <li><strong>Google 账户基本信息</strong>：你的姓名、电子邮箱地址、头像 URL 和账户唯一标识符（Google Account ID），用于识别你的账户并展示登录状态。</li>
+  <li><strong>你授权的 Google 服务数据</strong>：根据你授予的权限范围（scope），本应用会访问 [例如：你的 Google 联系人（姓名、电话号码、电子邮箱地址）]。本应用<strong>不会</strong>访问你未授权的任何 Google 数据。</li>
+  <li><strong>OAuth 访问令牌与刷新令牌</strong>：由 Google 签发，用于在授权有效期内代表你调用 Google API。</li>
+  <li><strong>基本运行日志</strong>：例如请求时间、错误信息，用于排查故障。日志中不包含你的联系人或邮件正文内容。</li>
+</ul>
+<p>本应用<strong>不会</strong>收集：你的 Google 账户密码、支付信息、位置数据、浏览历史，或任何与上述用途无关的个人信息。</p>
+
+<h2>3. 数据的使用方式</h2>
+<p>我们仅将收集到的数据用于以下目的：</p>
+<ul>
+  <li>验证你的身份并维持登录状态；</li>
+  <li>执行本应用的核心功能，即 [例如：读取并备份你的联系人信息]；</li>
+  <li>排查和修复应用故障、保障服务安全；</li>
+  <li>遵守适用的法律义务。</li>
+</ul>
+<p>本应用<strong>不会</strong>将你的数据用于广告投放、用户画像、信用评估、贷款审批，或任何形式的自动化决策。</p>
+
+<h2>4. 数据的存储与安全</h2>
+<ul>
+  <li>数据存储在 [例如：开发者本人的本地设备 / 位于 XX 地区的私有服务器]。传输过程使用 HTTPS 加密。</li>
+  <li>OAuth 令牌以加密形式存储，并仅在调用 Google API 时使用。</li>
+  <li>我们采取合理的技术与管理措施保护数据安全，但请注意，任何系统都无法保证绝对安全。</li>
+</ul>
+
+<h2>5. 数据的共享与披露</h2>
+<p>我们<strong>不会出售、出租或交易</strong>你的个人数据。除以下情形外，我们不会与任何第三方共享你的数据：</p>
+<ul>
+  <li>已获得你的明确同意；</li>
+  <li>为遵守法律法规、司法或行政机关的强制性要求；</li>
+  <li>为保护用户或公众的人身财产安全所必需。</li>
+</ul>
+<p>本应用使用的 Google API 服务受 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 服务用户数据政策</a>约束，包括其中的有限使用（Limited Use）要求。</p>
+
+<h2>6. 数据保留期限</h2>
+<p>我们仅在实现上述目的所必需的期间内保留你的数据。具体而言：[例如：联系人备份数据在你主动删除或撤销授权后 30 天内删除；OAuth 令牌在你撤销授权后立即失效并删除；运行日志保留不超过 90 天]。</p>
+
+<h2>7. 你的权利</h2>
+<p>你对自己的数据拥有以下控制权：</p>
+<ul>
+  <li><strong>撤销授权</strong>：访问 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 账户权限页面</a>，找到本应用并点击“移除访问权限”。撤销后，本应用将无法再访问你的 Google 数据。</li>
+  <li><strong>删除数据</strong>：发送邮件至 <code>[你的联系邮箱]</code>，说明你要删除的数据范围，我们会在 [例如：30 天] 内处理并确认。</li>
+  <li><strong>查询与更正</strong>：你可以通过上述邮箱查询我们持有的你的数据，并要求更正不准确的信息。</li>
+</ul>
+
+<h2>8. Google API 有限使用声明（Limited Use）</h2>
+<p>本应用对从 Google API 获取的信息的使用，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 服务用户数据政策</a>，包括其中的有限使用（Limited Use）要求。具体而言：</p>
+<ul>
+  <li>本应用仅将 Google 用户数据用于提供或改进本政策第 3 条中明确说明的、用户可见的核心功能；</li>
+  <li>本应用不会将 Google 用户数据用于广告用途；</li>
+  <li>本应用不会将 Google 用户数据出售给第三方；</li>
+  <li>本应用不会将 Google 用户数据用于确定信用度或用于贷款目的；</li>
+  <li>除非为提供或改进用户可见功能所必需、为遵守适用法律所必需、或作为合并/收购的一部分并已获得用户明确同意，本应用不会向第三方转让 Google 用户数据；</li>
+  <li>除为提供或改进本应用功能而处理数据所必需的人员外，其他人员无法读取 Google 用户数据。</li>
+</ul>
+
+<h2>9. 儿童隐私</h2>
+<p>本应用不面向 13 周岁以下的儿童，我们不会有意收集儿童的个人信息。如你认为我们无意中收集了儿童数据，请联系我们删除。</p>
+
+<h2>10. 政策变更</h2>
+<p>我们可能会更新本隐私政策。任何重大变更都会在本页面发布并更新顶部的“最后更新日期”。建议你定期查阅本页面。</p>
+
+<h2>11. 联系方式</h2>
+<p>如对本隐私政策或你的数据有任何疑问、请求或投诉，请联系：jixingwu@sjtu.edu.cn</p>
+<ul>
+  <li>开发者：计星武</li>
+  <li>电子邮箱：<code>[你的联系邮箱]</code></li>
+</ul>
+
 </body>
 </html>
